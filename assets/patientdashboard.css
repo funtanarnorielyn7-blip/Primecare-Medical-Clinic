@@ -1,0 +1,282 @@
+:root{
+--primary:#1D48C9;
+--background:#EBEEF3;
+--accent:#2EC6F2;
+}
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+/* BODY LAYOUT */
+
+body{
+background:var(--background);
+display:flex;
+height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:230px;
+background:var(--primary);
+color:white;
+padding:25px 20px;
+display:flex;
+flex-direction:column;
+}
+
+.sidebar h2{
+margin-bottom:30px;
+text-align:center;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar li{
+padding:12px 10px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.sidebar li:hover{
+background:var(--accent);
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:230px;
+background:var(--primary);
+color:white;
+padding:25px 20px;
+transition:0.3s;
+}
+
+/* COLLAPSED SIDEBAR */
+
+.sidebar.closed{
+width:70px;
+}
+
+/* HIDE TEXT WHEN CLOSED */
+
+.sidebar.closed li{
+font-size:0;
+}
+
+.sidebar.closed h2{
+font-size:0;
+}
+
+/* MAIN AREA */
+
+.main{
+flex:1;
+display:flex;
+flex-direction:column;
+transition:0.3s;
+}
+
+/* MENU BUTTON */
+
+.menu-btn{
+background:var(--accent);
+border:none;
+padding:8px 12px;
+font-size:18px;
+border-radius:5px;
+cursor:pointer;
+margin-right:20px;
+}
+
+.menu-btn:hover{
+background:var(--primary);
+color:white;
+}
+
+/* MAIN AREA */
+
+.main{
+flex:1;
+display:flex;
+flex-direction:column;
+height:100vh;
+}
+
+/* TOPBAR */
+
+.topbar{
+height:65px;
+background:white;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 30px;
+box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.welcome{
+font-weight:bold;
+color:var(--primary);
+}
+
+/* TOP RIGHT AREA */
+
+.top-right{
+display:flex;
+align-items:center;
+gap:25px;
+}
+
+/* NOTIFICATIONS */
+
+.notification-box{
+position:relative;
+cursor:pointer;
+font-size:20px;
+}
+
+.notif-count{
+position:absolute;
+top:-6px;
+right:-8px;
+background:var(--accent);
+color:white;
+font-size:11px;
+padding:3px 6px;
+border-radius:50%;
+}
+
+/* PROFILE MENU */
+
+.profile-menu{
+position:relative;
+}
+
+.profile-btn{
+cursor:pointer;
+font-weight:500;
+color:var(--primary);
+}
+
+/* DROPDOWN */
+
+.dropdown-menu{
+position:absolute;
+top:35px;
+right:0;
+background:white;
+border-radius:6px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+width:160px;
+display:none;
+flex-direction:column;
+overflow:hidden;
+}
+
+.dropdown-menu a{
+padding:10px 15px;
+text-decoration:none;
+color:#333;
+font-size:14px;
+transition:0.2s;
+}
+
+.dropdown-menu a:hover{
+background:var(--background);
+}
+
+/* CONTENT AREA */
+
+.content{
+flex:1;
+padding:30px;
+overflow-y:auto;
+}
+
+/* SECTION TITLE */
+
+.content h2{
+margin-bottom:15px;
+color:var(--primary);
+}
+
+/* CARDS */
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+margin-bottom:40px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+min-width:230px;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* HISTORY */
+
+.history{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.history-item{
+background:white;
+padding:12px 15px;
+border-radius:6px;
+box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* CTA BUTTON */
+
+.cta{
+margin-top:30px;
+}
+
+.cta button{
+background:var(--primary);
+color:white;
+padding:12px 20px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-size:15px;
+transition:0.3s;
+}
+
+.cta button:hover{
+background:var(--accent);
+}
+
+/* RESPONSIVE */
+
+@media (max-width:900px){
+
+.sidebar{
+width:180px;
+}
+
+.cards{
+flex-direction:column;
+}
+
+}
